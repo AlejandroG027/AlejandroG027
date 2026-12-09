@@ -25,15 +25,15 @@
   - [Click Here](https://github.com/AlejandroG027/fake_news_with_log_reg.git)
 - <b>Using Convolutional Neural Networks to identify abnormalities in Knee MRI Scans</b>
   - [Click Here](https://github.com/Iman-J-Gangeh/Medical-Imaging-CSC480.git)
-- <b>Statistical Consulting:[type here]</b>
+- <b>Statistical Consulting:[What affects theme park experience - accessability & inclusion]</b>
   - [Click Here](https://github.com/AlejandroG027/statistical_consulting_1)
-- <b>Statistical Consulting:[type here]</b>
+- <b>Statistical Consulting:[Analysis of infant feeding methods & satiety responsiveness]</b>
   - [Click Here](https://github.com/AlejandroG027/statistical_consulting_2)
-- <b>Statistical Consulting:[type here]</b>
+- <b>Statistical Consulting:[Does muic/audio affect strength output?]</b>
   - [Click Here](https://github.com/AlejandroG027/statistical_consulting_3)
-- <b>Categorical Data Analysis</b>
+- <b>ICU survival rates and associations w/ logistic regression</b>
   - [Click Here](https://github.com/AlejandroG027/categorical_data_analysis)
-- <b>Exploratory Analysis of Health</b>
+- <b>Exploratory Analysis of U.S. Adult Health (CDC)</b>
   - [Click Here](https://github.com/AlejandroG027/explanatory_analysis_of_health)
 
     
