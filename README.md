@@ -9,7 +9,7 @@
     - <b> MS Data Science </b>
     - Expected Graduation: March 2028
 
-<h2>🎓 Statistics Undergraduate Projects:</h2>
+<h2>📌 Statistics Undergraduate Projects:</h2>
 
 - <b>Bayesian Analysis of Professional Powerlifting (R, LaTeX)</b>
   - [Click Here](https://github.com/AlejandroG027/Bayesian-Analysis-of-Professional-Powerlifting.git)
@@ -39,7 +39,7 @@
 - <b>Does muic/audio affect strength output?</b>
   - [Click Here](https://github.com/AlejandroG027/statistical_consulting_3)
 
-<h2>🎓 Data Science Graduate Projects:</h2>
+<h2>📌 Data Science Graduate Projects:</h2>
 
 - <b>Exploratory Analysis of U.S. Adult Health (Python)</b>
   - [Click Here](https://github.com/AlejandroG027/explanatory_analysis_of_health)
