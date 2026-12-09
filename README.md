@@ -29,6 +29,7 @@
   - [Click Here](https://github.com/AlejandroG027/general-coding-with-java.git)
   
 <h2>👨‍💻 Statistical Consulting:</h2>
+
 - <b>What affects theme park experience - accessibility & inclusion (R, LaTeX)</b>
   - [Click Here](https://github.com/AlejandroG027/statistical_consulting_1)
 - <b>Analysis of infant feeding methods & satiety responsiveness (SAS)</b>
@@ -37,6 +38,7 @@
   - [Click Here](https://github.com/AlejandroG027/statistical_consulting_3)
 
 <h2>👨‍💻 Data Science Graduate Projects:</h2>
+
 - <b>Exploratory Analysis of U.S. Adult Health (Python)</b>
   - [Click Here](https://github.com/AlejandroG027/explanatory_analysis_of_health)
 
