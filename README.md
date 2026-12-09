@@ -9,7 +9,7 @@
     - <b> MS Data Science </b>
     - Expected Graduation: March 2028
 
-<h2>👨‍💻 Statistics and Programming Projects:</h2>
+<h2>👨‍💻 Statistics/ Programming/ Machine Learning Projects:</h2>
 
 - <b>Bayesian Analysis of Professional Powerlifting (R, LaTeX)</b>
   - [Click Here](https://github.com/AlejandroG027/Bayesian-Analysis-of-Professional-Powerlifting.git)
