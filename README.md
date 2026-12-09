@@ -13,7 +13,7 @@
 
 - <b>Bayesian Analysis of Professional Powerlifting (R, LaTeX)</b>
   - [Click Here](https://github.com/AlejandroG027/Bayesian-Analysis-of-Professional-Powerlifting.git)
-- <b>Linear Analysis of US Crime Rates</b>
+- <b>Linear Analysis of US Crime Rates (R, LaTeX)</b>
   - [Click Here](https://github.com/AlejandroG027/Linear-Analysis-of-US-Crime-Rates.git)
 - <b>Analyzing Statistical Research Papers: SAR and CAR Models</b>
   - [Click Here](https://github.com/AlejandroG027/Analyzing-Research-Papers.git)
@@ -21,19 +21,19 @@
   - [Click Here](https://github.com/AlejandroG027/Statistical-Analysis-With-R.git)
 - <b>General Coding Guide to Java</b>
   - [Click Here](https://github.com/AlejandroG027/general-coding-with-java.git)
-- <b>Logistic Regression and TF-IDF in Detecting Fake News</b>
+- <b>Logistic Regression and TF-IDF in Detecting Fake News (Python)</b>
   - [Click Here](https://github.com/AlejandroG027/fake_news_with_log_reg.git)
-- <b>Using Convolutional Neural Networks to identify abnormalities in Knee MRI Scans</b>
+- <b>Using Convolutional Neural Networks to identify abnormalities in Knee MRI Scans (Python)</b>
   - [Click Here](https://github.com/Iman-J-Gangeh/Medical-Imaging-CSC480.git)
-- <b>Statistical Consulting:What affects theme park experience - accessability & inclusion</b>
+- <b>Statistical Consulting: What affects theme park experience - accessibility & inclusion (R, LaTeX)</b>
   - [Click Here](https://github.com/AlejandroG027/statistical_consulting_1)
-- <b>Statistical Consulting:Analysis of infant feeding methods & satiety responsiveness</b>
+- <b>Statistical Consulting: Analysis of infant feeding methods & satiety responsiveness (SAS)</b>
   - [Click Here](https://github.com/AlejandroG027/statistical_consulting_2)
-- <b>Statistical Consulting:Does muic/audio affect strength output?</b>
+- <b>Statistical Consulting: Does muic/audio affect strength output?</b>
   - [Click Here](https://github.com/AlejandroG027/statistical_consulting_3)
-- <b>ICU survival rates and associations w/ logistic regression</b>
+- <b>ICU survival rates and associations w/ logistic regression (R, LaTeX)</b>
   - [Click Here](https://github.com/AlejandroG027/categorical_data_analysis)
-- <b>Exploratory Analysis of U.S. Adult Health (CDC)</b>
+- <b>Exploratory Analysis of U.S. Adult Health (Python)</b>
   - [Click Here](https://github.com/AlejandroG027/explanatory_analysis_of_health)
 
     
