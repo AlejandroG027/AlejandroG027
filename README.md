@@ -9,7 +9,7 @@
     - <b> MS Data Science </b>
     - Expected Graduation: March 2028
 
-<h2>👨‍💻 Statistics Undergraduate Projects:</h2>
+<h2>🎓 Statistics Undergraduate Projects:</h2>
 
 - <b>Bayesian Analysis of Professional Powerlifting (R, LaTeX)</b>
   - [Click Here](https://github.com/AlejandroG027/Bayesian-Analysis-of-Professional-Powerlifting.git)
@@ -30,7 +30,7 @@
 - <b>General Coding Guide to Java</b>
   - [Click Here](https://github.com/AlejandroG027/general-coding-with-java.git)
   
-<h2>👨‍💻 Statistical Consulting:</h2>
+<h2>👨🏽‍💻 Statistical Consulting:</h2>
 
 - <b>What affects theme park experience - accessibility & inclusion (R, LaTeX)</b>
   - [Click Here](https://github.com/AlejandroG027/statistical_consulting_1)
@@ -39,12 +39,12 @@
 - <b>Does muic/audio affect strength output?</b>
   - [Click Here](https://github.com/AlejandroG027/statistical_consulting_3)
 
-<h2>👨‍💻 Data Science Graduate Projects:</h2>
+<h2>🎓 Data Science Graduate Projects:</h2>
 
 - <b>Exploratory Analysis of U.S. Adult Health (Python)</b>
   - [Click Here](https://github.com/AlejandroG027/explanatory_analysis_of_health)
 
-<h2> 🤳 Connect with me:</h2>
+<h2>🤳 Connect with me:</h2>
 
 [<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 
