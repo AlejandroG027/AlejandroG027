@@ -2,10 +2,10 @@
   
 <h2>🎓 Current Education and Occupation:</h2>
 
-- California Polytechnic State University, San Luis Obispo
-    - <b> BS Statistics </b>
+- </b> California Polytechnic State University, San Luis Obispo </b>
+    - BS Statistics 
     - Was a Research Assistant at the Cal Poly Department of Statistics under Dr. Julia C. Schedler
-- Current Student at the University of California, San Diego
+- </b> University of California, San Diego </b>
     - <b> MS Data Science </b>
     - Expected Graduation: March 2028
 
