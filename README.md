@@ -3,7 +3,7 @@
 <h2>🎓 Current Education and Occupation:</h2>
 
 - <b>California Polytechnic State University, San Luis Obispo</b>
-    - BS Statistics 
+    - <b> BS Statistics </b> 
     - Was a Research Assistant at the Cal Poly Department of Statistics under Dr. Julia C. Schedler
 - <b>University of California, San Diego</b>
     - <b> MS Data Science </b>
