@@ -1,4 +1,4 @@
-<h1>Hi, I'm Alejandro! <br/><a href="https://github.com/AlejandroG027">Undergraduate Statistics Major & Reseach Assistant</a>
+<h1>Hello, I'm Alejandro! <br/><a href="https://github.com/AlejandroG027">Undergraduate Statistics Major & Reseach Assistant</a>
   
 <h2>🎓 Current Education and Occupation:</h2>
 
