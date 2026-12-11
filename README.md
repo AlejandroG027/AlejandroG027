@@ -39,6 +39,12 @@
 - <b>Does muic/audio affect strength output?</b>
   - [Click Here](https://github.com/AlejandroG027/statistical_consulting_3)
 
+<h2> 🔭 Ongoing Research </h2>
+
+[Spatial Statistics: SAR and CAR Modeling](https://github.com/LKantoro/SchedlerSpatialStatistics/tree/main)
+
+Lead Research Coordinator: [Dr. Julic C. Schedler](https://github.com/juliaSchedler)
+
 <h2>📌 Data Science Graduate Projects:</h2>
 
 - <b>Exploratory Analysis of U.S. Adult Health (Python)</b>
